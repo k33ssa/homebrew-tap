@@ -1,6 +1,6 @@
 cask "simpleisland" do
-  version "1.0.3"
-  sha256 "448c24ae6346a1258b00cc050ebec64ed05991ab8bfc12bec941ab9977c4da79"
+  version "1.0.4"
+  sha256 "2cc0eec3385783ae8133d1ee2fba98093bcd0de81a1ee51d35c69ac6534a29cf"
 
   url "https://github.com/k33ssa/SimpleIsland/releases/download/v#{version}/SimpleIsland-#{version}.zip"
   name "SimpleIsland"
